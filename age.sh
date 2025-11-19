@@ -9,7 +9,9 @@ if [[ $AGE -lt 1 ]] ; then
    echo "$NAME is a Todler "
  elif [[ $AGE -gt 5 && $AGE -le 12 ]]; then
    echo "$NAME is Senior Todler "
- elif [[ $AGE]]
+
+ elif [[ $AGE -gt 12 && $AGE -le 19 ]]; then
+  echo "$NAME is a tenager"  
  else
    echo "Invalid Option"
 
