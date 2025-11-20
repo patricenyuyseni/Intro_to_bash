@@ -1,4 +1,5 @@
 #!/bin/bash
 
 if 
-name=paul
+first_name=paul
+second_name=flezy
